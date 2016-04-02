@@ -9,14 +9,14 @@ This file defines all the default characters that come as part of XCOM2. The Cre
 ```
 static function X2CharacterTemplate CreateTemplate_YourFlashCharacter()
 {
-	local X2CharacterTemplate CharTemplate;
-	local LootReference Loot;
+    local X2CharacterTemplate CharTemplate;
+    local LootReference Loot;
 
-        // Get the base of your Character Template created, the needs to be unique.
-	`CREATE_X2CHARACTER_TEMPLATE(CharTemplate, 'YourFlashCharacter');
+    // Get the base of your Character Template created, the needs to be unique.
+    `CREATE_X2CHARACTER_TEMPLATE(CharTemplate, 'YourFlashCharacter');
 
-        // Configure your character template here.
+    // Configure your character template here.
 
-	return CharTemplate;
+    return CharTemplate;
 }
 ```
