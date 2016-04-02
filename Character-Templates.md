@@ -6,7 +6,7 @@ This file defines all the default characters that come as part of XCOM2. The Cre
 
 # Building a Character Template
 
-``
+```
 static function X2CharacterTemplate CreateTemplate_YourFlashCharacter()
 {
 	local X2CharacterTemplate CharTemplate;
@@ -19,4 +19,4 @@ static function X2CharacterTemplate CreateTemplate_YourFlashCharacter()
 
 	return CharTemplate;
 }
-``
+```
