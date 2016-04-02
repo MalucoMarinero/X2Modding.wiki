@@ -4,7 +4,7 @@ Character Templates define the behaviour for every mobile unit in the Tactical L
 
 This file defines all the default characters that come as part of XCOM2. The CreateTemplates function is meant to return an array, which will contain all the created CharacterTemplates (which are instances of X2CharacterTemplate).
 
-# Building a Character Template
+# Starting a Character Template
 
 ```
 static function X2CharacterTemplate CreateTemplate_YourFlashCharacter()
@@ -12,7 +12,7 @@ static function X2CharacterTemplate CreateTemplate_YourFlashCharacter()
     local X2CharacterTemplate CharTemplate;
     local LootReference Loot;
 
-    // Get the base of your Character Template created, the needs to be unique.
+    // Get the base of your Character Template created, the name needs to be unique.
     `CREATE_X2CHARACTER_TEMPLATE(CharTemplate, 'YourFlashCharacter');
 
     // Configure your character template here.
@@ -20,3 +20,5 @@ static function X2CharacterTemplate CreateTemplate_YourFlashCharacter()
     return CharTemplate;
 }
 ```
+
+# Customizing the Template
